@@ -24,3 +24,9 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@keyframes rainbow {
+  to {
+    background-position: 200% center;
+  }
+}
